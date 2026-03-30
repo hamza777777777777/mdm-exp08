@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="medical.xsl"?>
+
+<medicalstore>
+    <medicine>
+        <name>Paracetamol</name>
+        <company>Sun Pharma</company>
+        <price>50</price>
+    </medicine>
+
+    <medicine>
+        <name>Azithromycin</name>
+        <company>Cipla</company>
+        <price>120</price>
+    </medicine>
+
+    <medicine>
+        <name>Crocin</name>
+        <company>GSK</company>
+        <price>30</price>
+    </medicine>
+</medicalstore>
